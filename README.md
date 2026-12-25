@@ -1,4 +1,6 @@
 ## Hi there 👋
+# [📫 How to reach me](https://github.com/aimliu2/aimliu2/discussions/)
+please leave a message in a discussion. I will definitely reply as soon as possible.
 
 <!--
 **aimliu2/aimliu2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
